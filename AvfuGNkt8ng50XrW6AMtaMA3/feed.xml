@@ -22,10 +22,10 @@ Narrated with synthetic (text-to-speech) voices.</description>
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Module 1: Before the Cities (c. 10,000–4000 BCE)</title>
-      <guid isPermaLink="false">ancient-history-m01-before-the-cities-ava-rev3</guid>
+      <guid isPermaLink="false">ancient-history-m01-before-the-cities-ava-rev4</guid>
       <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
-      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m01-before-the-cities-ava-rev3.mp3" length="36617472" type="audio/mpeg"/>
-      <itunes:duration>3051</itunes:duration>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m01-before-the-cities-ava-rev4.mp3" length="36692640" type="audio/mpeg"/>
+      <itunes:duration>3058</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
@@ -88,10 +88,10 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     </item>
     <item>
       <title>Module 2, Part 2: The Wars of Sumer (c. 3800–2334 BCE)</title>
-      <guid isPermaLink="false">ancient-history-m02b-the-wars-of-sumer</guid>
+      <guid isPermaLink="false">ancient-history-m02b-the-wars-of-sumer-rev2</guid>
       <pubDate>Tue, 24 Nov 2026 09:30:00 +0000</pubDate>
-      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m02b-the-wars-of-sumer.mp3" length="31712256" type="audio/mpeg"/>
-      <itunes:duration>2643</itunes:duration>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m02b-the-wars-of-sumer-rev2.mp3" length="31700448" type="audio/mpeg"/>
+      <itunes:duration>2642</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
@@ -121,10 +121,10 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     </item>
     <item>
       <title>Module 3, Part 1: Before the Pharaohs (c. 5000–3000 BCE)</title>
-      <guid isPermaLink="false">ancient-history-m03a-before-the-pharaohs-ava-rev2</guid>
+      <guid isPermaLink="false">ancient-history-m03a-before-the-pharaohs-ava-rev3</guid>
       <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m03a-before-the-pharaohs-ava-rev2.mp3" length="30313728" type="audio/mpeg"/>
-      <itunes:duration>2526</itunes:duration>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m03a-before-the-pharaohs-ava-rev3.mp3" length="30333312" type="audio/mpeg"/>
+      <itunes:duration>2528</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <itunes:episode>4</itunes:episode>
@@ -252,9 +252,174 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Module 5, Part 1: The Heirs of Ur: Isin, Larsa and the Amorite Kings (c. 2017–1792 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m05-the-heirs-of-ur</guid>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m05-the-heirs-of-ur.mp3" length="27489600" type="audio/mpeg"/>
+      <itunes:duration>2291</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <description>An official sent to buy grain keeps it, and founds a kingdom. After the fall of Ur, the cities of Isin and Larsa fight for two centuries over who will inherit its world, with armies, with priestesses and by turning whole rivers aside. Amorite families take one throne after another, a gardener becomes king when the real one dies over his soup, or so the legend says, and Rim-Sin of Larsa wins a victory he counts his years from for the rest of his reign. Waiting in the wings is a small town called Babylon.
+
+Questions to think about:
+
+1. Ishbi-Erra let his king go hungry, and then freed his king's city. Was he a traitor who got lucky, or a realist who saved what could be saved?
+
+2. The Amorites were mocked by the scribes, hired by the generals and finally crowned by the priests. When does a newcomer stop being an outsider?
+
+3. Rim-Sin told the world, over and over, that he'd spared the people of the cities he took. If he was exaggerating, does it still matter that this was what he wanted to be praised for?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>An official sent to buy grain keeps it, and founds a kingdom. After the fall of Ur, the cities of Isin and Larsa fight for two centuries over who will inherit its world, with armies, with priestesses and by turning whole rivers aside. Amorite families take one throne after another, a gardener becomes king when the real one dies over his soup, or so the legend says, and Rim-Sin of Larsa wins a victory he counts his years from for the rest of his reign. Waiting in the wings is a small town called Babylon.
+
+Questions to think about:
+
+1. Ishbi-Erra let his king go hungry, and then freed his king's city. Was he a traitor who got lucky, or a realist who saved what could be saved?
+
+2. The Amorites were mocked by the scribes, hired by the generals and finally crowned by the priests. When does a newcomer stop being an outsider?
+
+3. Rim-Sin told the world, over and over, that he'd spared the people of the cities he took. If he was exaggerating, does it still matter that this was what he wanted to be praised for?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 5, Part 2: Merchants, Prophets and Kings: Kanesh and Mari (c. 2000–1761 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m05a-merchants-prophets-and-kings-ava-rev2</guid>
+      <pubDate>Fri, 01 Jan 2027 20:10:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m05a-merchants-prophets-and-kings-ava-rev2.mp3" length="26604864" type="audio/mpeg"/>
+      <itunes:duration>2217</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <description>"Send silver… let me see you while I am still alive!" For the first time we hear ordinary people: the merchants of Assur and their wives, trading tin and cloth across a thousand kilometres from Kanesh, and the royal letters of Mari, full of prophets, worried sons and scheming kings. Plus the wars of Shamshi-Adad and Zimri-Lim, and Anitta, the king who cursed the ruins of Hattusa.
+
+Questions to think about:
+
+1. The Amorites went from despised outsiders to kings of nearly every Mesopotamian city. Was that a conquest or an assimilation? Are those the same thing?
+
+2. The merchants of Assur ran partnerships, loans and investment funds without coins or banks. Are money and markets really modern inventions?
+
+3. The women of Assur ran households and businesses for years on end. Does that make Assur unusual, or do we just happen to have their letters?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>"Send silver… let me see you while I am still alive!" For the first time we hear ordinary people: the merchants of Assur and their wives, trading tin and cloth across a thousand kilometres from Kanesh, and the royal letters of Mari, full of prophets, worried sons and scheming kings. Plus the wars of Shamshi-Adad and Zimri-Lim, and Anitta, the king who cursed the ruins of Hattusa.
+
+Questions to think about:
+
+1. The Amorites went from despised outsiders to kings of nearly every Mesopotamian city. Was that a conquest or an assimilation? Are those the same thing?
+
+2. The merchants of Assur ran partnerships, loans and investment funds without coins or banks. Are money and markets really modern inventions?
+
+3. The women of Assur ran households and businesses for years on end. Does that make Assur unusual, or do we just happen to have their letters?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 5, Part 3: Hammurabi's Babylon (1792–1595 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m05b-hammurabis-babylon-ava-rev2</guid>
+      <pubDate>Fri, 01 Jan 2027 20:20:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m05b-hammurabis-babylon-ava-rev2.mp3" length="32272704" type="audio/mpeg"/>
+      <itunes:duration>2689</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <description>"May any wronged man who has a lawsuit come before the image of me, the king of justice." Hammurabi's stela promises justice carved in stone. Was it ever true? Hammurabi's wars and letters, what his laws really were, life and schooling in Old Babylonian cities, and Babylon's fall. With the siege of Hiritum, the fall of Larsa and Mari, the great southern revolt, and the Hittite raid that ended it all.
+
+Questions to think about:
+
+1. If Hammurabi's laws weren't applied in court, are they still laws? What's the difference between a law and a statement about justice?
+
+2. The laws treated classes differently. Is that worse than one rule for everyone that isn't enforced, or simply more honest?
+
+3. Why do societies keep a classical language alive long after anyone speaks it? What does it give them?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>"May any wronged man who has a lawsuit come before the image of me, the king of justice." Hammurabi's stela promises justice carved in stone. Was it ever true? Hammurabi's wars and letters, what his laws really were, life and schooling in Old Babylonian cities, and Babylon's fall. With the siege of Hiritum, the fall of Larsa and Mari, the great southern revolt, and the Hittite raid that ended it all.
+
+Questions to think about:
+
+1. If Hammurabi's laws weren't applied in court, are they still laws? What's the difference between a law and a statement about justice?
+
+2. The laws treated classes differently. Is that worse than one rule for everyone that isn't enforced, or simply more honest?
+
+3. Why do societies keep a classical language alive long after anyone speaks it? What does it give them?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 6, Part 1: Famine, Recovery and the Middle Kingdom (c. 2181–1700 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m06a-famine-recovery-and-the-middle-kingdom-ava-rev2</guid>
+      <pubDate>Fri, 01 Jan 2027 20:30:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m06a-famine-recovery-and-the-middle-kingdom-ava-rev2.mp3" length="30699360" type="audio/mpeg"/>
+      <itunes:duration>2558</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <description>"The entire country had become like a starved grasshopper." After the pyramid age, Egypt broke apart. Provincial strongmen, famine and civil war, then reunion under Mentuhotep and the classical Middle Kingdom: new kings, great literature, and fortresses on the Nubian frontier. With the long war between Thebes and the north, the murder of Amenemhat the First, and Senwosret the Third's campaigns in Nubia and Canaan.
+
+Questions to think about:
+
+1. If wealth stayed in the provinces and ordinary people were buried better, whose dark age was the First Intermediate Period?
+
+2. Amenemhat the First seized the throne and had it 'foretold' in a prophecy. When does history-writing become propaganda?
+
+3. Why do some rulers care so much about a line on the map? What did the Nubian fortresses actually protect?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>"The entire country had become like a starved grasshopper." After the pyramid age, Egypt broke apart. Provincial strongmen, famine and civil war, then reunion under Mentuhotep and the classical Middle Kingdom: new kings, great literature, and fortresses on the Nubian frontier. With the long war between Thebes and the north, the murder of Amenemhat the First, and Senwosret the Third's campaigns in Nubia and Canaan.
+
+Questions to think about:
+
+1. If wealth stayed in the provinces and ordinary people were buried better, whose dark age was the First Intermediate Period?
+
+2. Amenemhat the First seized the throne and had it 'foretold' in a prophecy. When does history-writing become propaganda?
+
+3. Why do some rulers care so much about a line on the map? What did the Nubian fortresses actually protect?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 6, Part 2: The Hyksos, Kerma and the War of Liberation (c. 1700–1550 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m06b-the-hyksos-kerma-and-the-war-of-liberation-ava-rev2</guid>
+      <pubDate>Fri, 01 Jan 2027 20:40:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/m06b-the-hyksos-kerma-and-the-war-of-liberation-ava-rev2.mp3" length="27868032" type="audio/mpeg"/>
+      <itunes:duration>2322</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>12</itunes:episode>
+      <description>A CT scan of King Seqenenre Tao's mummy shows how he died: in battle against the foreign kings of the north. Who were the Hyksos really? The rise of Kerma, Egypt's great rival in Nubia, and the Theban war that drove the Hyksos out and set Egypt on the road to empire. With Kush's raid deep into Egypt, the letter Kamose intercepted in the desert, and the sieges of Avaris and Sharuhen.
+
+Questions to think about:
+
+1. The Hyksos were remembered as invaders but descended from long-settled immigrants. When does an immigrant community stop being foreign, and who decides?
+
+2. Reisner couldn't believe Africans had built Kerma, and that shaped scholarship for fifty years. What assumptions might be shaping how we read the past today?
+
+3. Kamose's councillors told him things were fine as they were. Were they wrong, or did Kamose get lucky?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>A CT scan of King Seqenenre Tao's mummy shows how he died: in battle against the foreign kings of the north. Who were the Hyksos really? The rise of Kerma, Egypt's great rival in Nubia, and the Theban war that drove the Hyksos out and set Egypt on the road to empire. With Kush's raid deep into Egypt, the letter Kamose intercepted in the desert, and the sieges of Avaris and Sharuhen.
+
+Questions to think about:
+
+1. The Hyksos were remembered as invaders but descended from long-settled immigrants. When does an immigrant community stop being foreign, and who decides?
+
+2. Reisner couldn't believe Africans had built Kerma, and that shaped scholarship for fifty years. What assumptions might be shaping how we read the past today?
+
+3. Kamose's councillors told him things were fine as they were. Were they wrong, or did Kamose get lucky?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Optional: Rivers, Coasts and Climate 1. The Wandering Euphrates</title>
       <guid isPermaLink="false">ancient-history-opt-rivers-1-wandering-euphrates-ava</guid>
-      <pubDate>Thu, 26 Nov 2026 09:01:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:41:00 +0000</pubDate>
       <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-rivers-1-wandering-euphrates-ava.mp3" length="19251360" type="audio/mpeg"/>
       <itunes:duration>1604</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -287,7 +452,7 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     <item>
       <title>Optional: Rivers, Coasts and Climate 2. Branches, Bays and a Lost River</title>
       <guid isPermaLink="false">ancient-history-opt-rivers-2-branches-bays-lost-river-ava</guid>
-      <pubDate>Thu, 26 Nov 2026 09:02:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:42:00 +0000</pubDate>
       <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-rivers-2-branches-bays-lost-river-ava.mp3" length="24352704" type="audio/mpeg"/>
       <itunes:duration>2029</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -320,7 +485,7 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     <item>
       <title>Optional: Rivers, Coasts and Climate 3. Droughts and Empires</title>
       <guid isPermaLink="false">ancient-history-opt-rivers-3-droughts-and-empires-ava</guid>
-      <pubDate>Thu, 26 Nov 2026 09:03:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:43:00 +0000</pubDate>
       <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-rivers-3-droughts-and-empires-ava.mp3" length="18222624" type="audio/mpeg"/>
       <itunes:duration>1519</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -352,10 +517,10 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     </item>
     <item>
       <title>Optional: Living With Animals 1. The First Friend</title>
-      <guid isPermaLink="false">ancient-history-opt-animals-1-the-first-friend-ava</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-animals-1-the-first-friend-ava.mp3" length="19628928" type="audio/mpeg"/>
-      <itunes:duration>1636</itunes:duration>
+      <guid isPermaLink="false">ancient-history-opt-animals-1-the-first-friend-ava-rev2</guid>
+      <pubDate>Fri, 01 Jan 2027 20:44:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-animals-1-the-first-friend-ava-rev2.mp3" length="19599264" type="audio/mpeg"/>
+      <itunes:duration>1633</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>2</itunes:season>
       <itunes:episode>4</itunes:episode>
@@ -386,7 +551,7 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     <item>
       <title>Optional: Living With Animals 2. From Hunting to Herding</title>
       <guid isPermaLink="false">ancient-history-opt-animals-2-from-hunting-to-herding-ava</guid>
-      <pubDate>Sat, 28 Nov 2026 09:01:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:45:00 +0000</pubDate>
       <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-animals-2-from-hunting-to-herding-ava.mp3" length="17195040" type="audio/mpeg"/>
       <itunes:duration>1433</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
@@ -419,7 +584,7 @@ Narrated with a synthetic voice. Sources and disputed points are in the episode'
     <item>
       <title>Optional: Living With Animals 3. The Cat That Walked by Himself</title>
       <guid isPermaLink="false">ancient-history-opt-animals-3-the-cat-that-walked-by-himself-ava</guid>
-      <pubDate>Sat, 28 Nov 2026 09:02:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:46:00 +0000</pubDate>
       <enclosure url="https://davideaurum.github.io/ancient-history-podcast/AvfuGNkt8ng50XrW6AMtaMA3/opt-animals-3-the-cat-that-walked-by-himself-ava.mp3" length="18183168" type="audio/mpeg"/>
       <itunes:duration>1515</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
